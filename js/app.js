@@ -34,9 +34,10 @@ const AVISO=callout("Seguridad","Movimiento suave, sin forzar y sin retener la r
 /* ---------- páginas ---------- */
 const PAGES={};
 const NAV=[
- ["Empezar",[["#/","Inicio","🏠"],["#/ruta","Ruta 0→80","🧭"],["#/seguridad","Seguridad","🛡️"]]],
- ["Practicar",[["#/baduanjin","Baduanjin · 8 piezas","🌀"],["#/yijinjing","Yijinjing · 12 formas","🐉"],["#/diario","Diario y experimento","📓"]]],
- ["Entender",[["#/fundamentos","Qi, dantian y meridianos","☯️"],["#/mapa","Mapa: chakras, flujos, cuerpo","🧬"],["#/cuerpo","Cuerpo y fascias","🦴"],["#/respiracion","Respiración y presencia","🌬️"]]],
+ ["Empezar",[["#/","Inicio","🏠"],["#/ruta","Ruta 0→80","🧭"],["#/plan","Plan de 16 semanas","🗓️"],["#/seguridad","Seguridad","🛡️"]]],
+ ["Practicar",[["#/sesion","Sesión de hoy (cronómetro)","⏱️"],["#/baduanjin","Baduanjin · 8 piezas","🌀"],["#/yijinjing","Yijinjing · 12 formas","🐉"],["#/diario","Diario y experimento","📓"]]],
+ ["Entender",[["#/lecciones","Diez mini-lecciones","💡"],["#/fundamentos","Qi, dantian y meridianos","☯️"],["#/mapa","Mapa: chakras, flujos, cuerpo","🧬"],["#/cuerpo","Cuerpo y fascias","🦴"],["#/respiracion","Respiración y presencia","🌬️"]]],
+ ["Jugar",[["#/quiz","Quiz por temas","🎯"],["#/mitos","¿Mito o realidad?","⚖️"],["#/logros","Logros y XP","🏆"]]],
  ["Contrastar",[["#/evidencia","Evidencia","🔬"],["#/investigar","Por investigar","🔎"],["#/videos","Vídeos y fotos","🎬"],["#/glosario","Glosario","📖"],["#/fuentes","Fuentes","📚"]]]
 ];
 
@@ -62,6 +63,9 @@ PAGES.home=()=>{
   <a class="tile" href="#/evidencia"><b>🔬 Evidencia</b><p>Seis revisiones leídas y qué no se sostiene todavía.</p></a>
   <a class="tile" href="#/investigar"><b>🔎 Por investigar</b><p>Tabla de cosas por mirar, aprender o evaluar antes y durante el curso.</p></a>
   <a class="tile" href="#/videos"><b>🎬 Vídeos y fotos</b><p>18 vídeos comprobados (existen y coinciden con su título) y huecos para tus fotos.</p></a>
+  <a class="tile" href="#/sesion"><b>⏱️ Sesión de hoy</b><p>Elige 5, 10 o 20 minutos: cronómetro guiado y respiración con ritmo.</p></a>
+  <a class="tile" href="#/quiz"><b>🎯 Quiz y mitos</b><p>Juega para aprender a separar investigación, tradición y humo. Ganas XP.</p></a>
+  <a class="tile" href="#/lecciones"><b>💡 Diez mini-lecciones</b><p>Teoría en tres minutos, con historias y una prueba de un minuto.</p></a>
   <a class="tile" href="#/diario"><b>📓 Diario</b><p>Entradas que exportas al formato del archivo <code>curso_qigong.md</code>.</p></a>
  </div>
  ${AVISO}`;
@@ -289,6 +293,7 @@ PAGES.fuentes=()=>`<div class="crumb">Contrastar</div><h1>Fuentes</h1>
  <div class="callout gold"><b class="t">Rigor</b>Los libros tradicionales apenas citan estudios; sus afirmaciones de salud no se han tratado como pruebas. Las notas de estudio de cada libro están en la carpeta del proyecto.</div>
  <h2>Qué no he hecho</h2><p>No he visto los vídeos enteros, no he leído los artículos completos (solo los resúmenes) y no puedo ver tu postura.</p>`;
 
+window.QG={PAGES,get S(){return S},save,tag,callout,esc,route:()=>route(),$,$$,score,hooks:[],addXP(n){S.xp=(S.xp||0)+n;save();updateMini()}};
 /* ---------- router ---------- */
 function route(){
  const h=(location.hash||"#/").replace(/^#\/?/,"");
@@ -301,7 +306,7 @@ function route(){
  $("nav.side").classList.remove("open");
  updateMini();bind();if(key==="home")qi();
 }
-function updateMini(){const s=score();$("#mini").innerHTML=`<b>${s}</b>/80 · ${nivel(s).nombre}`}
+function updateMini(){const s=score();$("#mini").innerHTML=`<b>${s}</b>/80 · ${nivel(s).nombre} · ⚡${(window.QG&&window.QG.xpTotal)?window.QG.xpTotal():(S.xp||0)}`}
 function buildNav(){
  $("nav.side").innerHTML=NAV.map(g=>`<h4>${g[0]}</h4>${g[1].map(l=>`<a href="${l[0]}">${l[2]} ${l[1]}</a>`).join("")}`).join("");
 }
@@ -329,7 +334,7 @@ function bind(){
   else{const d=DANTIAN.find(x=>x.id===id);h=`<h3 style="color:var(--gold)">${d.nom}</h3><p><small>${d.zona}</small></p><p>${tag("trad")} ${d.txt}</p><p>${tag("no")} Sin correlato anatómico demostrado.</p>`}
   $("#bpanel").innerHTML=h});
  $$("#layers .chip").forEach(c=>c.onclick=()=>{c.classList.toggle("on");const m={chk:".gchk",dan:".gdan",flu:".gflu"}[c.dataset.l];$(m).style.display=c.classList.contains("on")?"":"none"});
- $("#cc")&&0;
+ (window.QG.hooks||[]).forEach(h=>h());
 }
 
 /* ---------- búsqueda ---------- */
