@@ -1,0 +1,125 @@
+// Evidencia comprobada (resúmenes leídos el 25-12-2026), tareas de investigación, vídeos verificados, glosario y fuentes.
+window.EVIDENCIA = [
+ {tema:"Tai chi y caídas (mayores)", tag:"inv", ref:"Cochrane, «Exercise for preventing falls in older people living in the community» (2019)", url:"https://pubmed.ncbi.nlm.nih.gov/30703272/",
+  res:"El tai chi reduce el número de personas que sufren caídas (RR 0,80; 8 estudios, 2.677 participantes; el resumen la califica de certeza alta) y puede reducir la tasa de caídas un 19 % (certeza baja).",
+  lim:"Es tai chi, no qigong, y en personas mayores. Para J (51 años) sirve como prueba de que el movimiento lento entrena el equilibrio."},
+ {tema:"Baduanjin y función física", tag:"inv", ref:"Lin et al., BMC Complementary Medicine and Therapies (2023)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC9901146",
+  res:"14 ensayos aleatorizados con 1.048 participantes de mediana edad y mayores. Los autores concluyen que el Baduanjin puede mejorar equilibrio, condición cardiorrespiratoria y fuerza muscular.",
+  lim:"Ellos mismos dicen que la evidencia es limitada: pocos ensayos, muestras pequeñas, sin cegamiento posible, frecuencias muy distintas."},
+ {tema:"Yijinjing y fuerza en mayores", tag:"inv", ref:"Zhang et al., Frontiers in Medicine (2024)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC11543491/",
+  res:"10 ensayos con 590 personas de más de 60 años. Efectos grandes en la prueba de levantarse de la silla (g≈1,06), pequeños en fuerza de agarre (g≈0,25).",
+  lim:"Certeza GRADE baja en las principales medidas; ningún ensayo de alta calidad. Todos los participantes eran mayores de 60, con 75 % de mujeres."},
+ {tema:"Tai chi y qigong, ansiedad y depresión (mayores)", tag:"inv", ref:"Dong et al., Medicine (Baltimore), 2025", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC11936652/",
+  res:"31 ensayos, 2.501 participantes de 60 años o más (23 de tai chi, 8 de qigong). Los autores informan de reducciones de síntomas de ansiedad y depresión.",
+  lim:"Heterogeneidad muy alta (I² 96 % y 85 %), autoinformes, sin cegamiento. En la copia que leí las cifras del resumen y del texto no coincidían, así que no cito tamaños de efecto."},
+ {tema:"Respiración lenta y variabilidad cardiaca", tag:"inv", ref:"Laborde et al., Neuroscience & Biobehavioral Reviews 138 (2022)", url:"https://fis.dshs-koeln.de/de/publications/effects-of-voluntary-slow-breathing-on-heart-rate-and-heart-rate-/",
+  res:"223 estudios. La respiración lenta voluntaria aumenta la variabilidad cardiaca mediada por el vago, en sesión, justo después y tras programas de varias sesiones.",
+  lim:"Mide marcadores fisiológicos, no «energía». Los autores son prudentes: podría recomendarse como técnica barata y con pocos efectos adversos."},
+ {tema:"Respiración lenta, presión arterial y estrés", tag:"inv", ref:"Metaanálisis en Springer (2023), 31 estudios (9 ensayos aleatorizados)", url:"https://link.springer.com/article/10.1007/s12671-023-02294-2",
+  res:"En adultos no clínicos baja la presión sistólica (efecto moderado) y sube la variabilidad cardiaca; el estrés percibido baja de forma marginal.",
+  lim:"Pocos estudios por resultado, efectos a largo plazo con solo dos estudios. Título y autores no figuraban en la página que leí: compruébalos en el enlace."},
+ {tema:"Chakras", tag:"no", ref:"Resumen histórico (Wikipedia, con las referencias de Leland y otros)", url:"https://en.wikipedia.org/wiki/Chakra",
+  res:"Concepto tántrico indio con historia documentable. El artículo afirma que no hay evidencia científica de que existan como estructuras.",
+  lim:"Es una enciclopedia: la tarea de investigación incluye leer a Kurt Leland (Rainbow Body) y a Woodroffe en la fuente."},
+ {tema:"Líneas miofasciales de Myers", tag:"no", ref:"Thomas Myers, Anatomy Trains (3.ª ed., 2014), introducción", url:"",
+  res:"El propio autor escribe que no es una ciencia establecida y que es pronto para afirmar que las líneas tengan realidad objetiva.",
+  lim:"Útil como mapa de atención. Lo que sí tiene apoyo: el tejido conectivo responde a la carga y mejora con progresión lenta."},
+ {tema:"Estudios chinos del libro de Cohen (hipertensión, úlceras…)", tag:"no", ref:"Kenneth Cohen, The Way of Qigong (2000), cap. 5", url:"",
+  res:"Cita series de casos y ensayos de los años 70-80 con resultados llamativos.",
+  lim:"Cohen reconoce que muchos estudios tuvieron defectos (sin controles, muestras pequeñas). No usar como respaldo."},
+ {tema:"Afirmaciones de eficacia de los manuales CHQA", tag:"no", ref:"Prólogos de Ba Duan Jin y Yi Jin Jing (CHQA)", url:"",
+  res:"Afirman que mejoran el sistema cardiovascular, la inmunidad, curan esclerosis coronaria, etc.",
+  lim:"No citan estudios. Tratarlas como no verificadas."}
+];
+
+window.TAREAS = [
+ {id:"t1", tipo:"Leer", prio:"Alta", t:"Leer el resumen de la revisión «Baduanjin Qigong for Health Benefits» (2017, ensayos aleatorizados)", donde:"PubMed 28367223", url:"https://pubmed.ncbi.nlm.nih.gov/28367223/", por:"Es la revisión general más citada. La encontré pero no pude leer su resumen."},
+ {id:"t2", tipo:"Leer", prio:"Alta", t:"Revisión de Baduanjin con dolor musculoesquelético y sueño en enfermedades crónicas", donde:"PMC5858275", url:"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5858275/", por:"Para saber qué hay detrás del «mejora el sueño»."},
+ {id:"t3", tipo:"Evaluar", prio:"Alta", t:"Comparar 3 vídeos de Baduanjin con las descripciones de tu libro CHQA", donde:"Pestaña Vídeos", url:"#/videos", por:"No he visto los vídeos enteros: hay que comprobar que enseñan la versión que estudias."},
+ {id:"t4", tipo:"Evaluar", prio:"Alta", t:"Grabarte en vídeo una sesión de Baduanjin y revisar pies, rodillas y hombros", donde:"Tu móvil", url:"", por:"No puedo ver tu postura; la grabación es la forma más barata de corregirla."},
+ {id:"t5", tipo:"Aprender", prio:"Alta", t:"Aprender a medir tu pulso en reposo y hacer el test de silla de 30 s y de equilibrio (semana 0)", donde:"Tabla del experimento personal", url:"#/diario", por:"Sin una línea de base no hay forma de saber qué te cambia."},
+ {id:"t6", tipo:"Leer", prio:"Media", t:"Leer en la fuente a Kurt Leland, «Rainbow Body», sobre la historia occidental de los chakras", donde:"Libro", url:"", por:"Contrastar la línea de tiempo de Wikipedia con un especialista."},
+ {id:"t7", tipo:"Leer", prio:"Media", t:"Leer las notas del capítulo 17 de Cohen (seguridad) y la lista de desviaciones de Yang", donde:"Carpeta notas_estudio", url:"", por:"Construir tu propia lista de señales para parar."},
+ {id:"t8", tipo:"Leer", prio:"Media", t:"Cap. 6 a 13 de Mitchell, «Comprehensive Guide» (solo leí los títulos)", donde:"Libro", url:"", por:"Para saber qué sistema describe sin tomarlo como instrucciones."},
+ {id:"t9", tipo:"Leer", prio:"Media", t:"Capítulos 9 a 13 de Yang, «Root of Chinese Qigong» (no estudiados)", donde:"Libro", url:"", por:"Completar el marco tradicional."},
+ {id:"t10", tipo:"Buscar", prio:"Media", t:"Buscar estudios sobre Yijinjing y Baduanjin con medidas de equilibrio en adultos de 40-60 años", donde:"PubMed, Google Scholar", url:"", por:"Casi toda la evidencia que encontré es en mayores de 60."},
+ {id:"t11", tipo:"Buscar", prio:"Media", t:"Buscar revisiones sobre qigong y presión arterial y dolor lumbar", donde:"PubMed", url:"", por:"Verificar antes de afirmar nada de salud (regla del proyecto)."},
+ {id:"t12", tipo:"Buscar", prio:"Media", t:"Buscar evidencia sobre estar de pie en meditación (zhan zhuang) y sobre atención al cuerpo/interocepción", donde:"PubMed", url:"", por:"Es la práctica más simple de presencia; no he comprobado qué respaldo tiene."},
+ {id:"t13", tipo:"Evaluar", prio:"Media", t:"Aplicar la lista de criterios a cualquier curso de pago o escuela de nei gong antes de contratar nada", donde:"Pestaña Vídeos", url:"#/videos", por:"El proyecto pide ser crítico con cursos de pago."},
+ {id:"t14", tipo:"Buscar", prio:"Media", t:"Localizar un profesor presencial de qigong o taichi y asistir a una clase de prueba", donde:"Tu zona", url:"", por:"Recomendado por Mitchell, por Wayne y por las normas de este curso."},
+ {id:"t15", tipo:"Leer", prio:"Baja", t:"Langevin: acupuntura y planos fasciales", donde:"Artículos originales", url:"", por:"Myers lo cita como hipótesis; hay que ver la fuente y su calidad."},
+ {id:"t16", tipo:"Leer", prio:"Baja", t:"«Qi-gong psychotic reaction» en el DSM-IV y bibliografía posterior", donde:"Cohen cap. 17 y PubMed", url:"", por:"Entender por qué se desaconseja la práctica excesiva con visualización o retención de aire."},
+ {id:"t17", tipo:"Aprender", prio:"Baja", t:"Cómo se mide la variabilidad cardiaca con una banda o reloj, y sus límites", donde:"Documentación del dispositivo", url:"", por:"Si quieres un dato objetivo de calma."},
+ {id:"t18", tipo:"Evaluar", prio:"Baja", t:"Decidir si quieres seguir con taichi (el libro de Wayne tiene programa de 12 semanas)", donde:"Fase 5", url:"", por:"Decisión para después de la Fase 4."}
+];
+
+window.VIDEOS = [
+ {id:"rSzpTLQap0o", g:"Baduanjin", idioma:"EN", t:"Health Qigong - Ba duan Jin / Eight Pieces of Brocade by Li Hui (Faye Yip) [1080p]", c:"Deyin Taijiquan Institute", nota:"El título usa «Health Qigong», nombre de la serie CHQA. Compruébalo contra tu libro."},
+ {id:"ENCZb1z9tYg", g:"Baduanjin", idioma:"EN", t:"Health Qigong with Yan (八段锦 英文版 Ba Duan Jin) - Eight Pieces of Brocade (English)", c:"Follow Me Learn Tai-Ji", nota:"Instrucción en inglés; también usa el nombre «Health Qigong»."},
+ {id:"tyN-OCAIhec", g:"Baduanjin", idioma:"EN", t:"Baduanjin Qigong for Beginners — 8 Pieces of Brocade (Full Routine)", c:"Todds Zen", nota:"Rutina completa para principiantes; no sé qué versión sigue."},
+ {id:"BQ42w9NZHfA", g:"Baduanjin", idioma:"EN", t:"Eight Brocades Qigong Practice with English instruction", c:"QIGONG TAICHI CENTRE | Yogalily Studio", nota:"Con instrucción hablada."},
+ {id:"CeoZLgrKWx0", g:"Baduanjin", idioma:"ES", t:"BADUANJIN - Las 8 piezas del brocado de seda", c:"Teresa Menchén", nota:"En español."},
+ {id:"QXBc7b5SLns", g:"Baduanjin", idioma:"ES", t:"Qi Gong BA DUAN JIN - Los 8 Brocados de Seda", c:"Prof. Liu Zheng - Medicina China", nota:"En español. Ojo: el canal habla de medicina china; no aceptes afirmaciones de salud sin fuente."},
+ {id:"HHM04rVshTg", g:"Baduanjin", idioma:"ES", t:"Clase abierta de Ba Duan Jin - Qigong", c:"Anibal Tanus", nota:"Clase en español."},
+ {id:"3BWis6wx87Y", g:"Baduanjin", idioma:"ES", t:"Mantener la buena Salud - Ba Duan Jin - Qi Gong", c:"Erika Modlmayer (Shang Kieh)", nota:"En español."},
+ {id:"5d-aBIOKg_8", g:"Yijinjing", idioma:"EN", t:"Yi Jin Jing Qigong Tutorial with English Instruction", c:"QIGONG TAICHI CENTRE | Yogalily Studio", nota:"Tutorial con instrucción."},
+ {id:"Ae2u4woPi6E", g:"Yijinjing", idioma:"EN", t:"Yi Jin Jing (易筋经) 12 Forms Qi Gong Exercise and Tutorial", c:"Flash Dniwer", nota:"Las 12 formas con tutorial."},
+ {id:"C5bmS9MTlcI", g:"Yijinjing", idioma:"EN", t:"12 Forms Yi Jin Jing - Improve flexibility, strength, and cardiovascular health", c:"Yutao Life", nota:"El título promete beneficios; trátalo como publicidad hasta ver fuentes."},
+ {id:"CwC48v8vVqU", g:"Yijinjing", idioma:"EN", t:"Yi Jin Jing 10 minute 12 exercise Qigong", c:"Tim Butt", nota:"Versión de 10 minutos, útil para repasar cuando ya sepas las formas."},
+ {id:"x5gvyfw9r5M", g:"Yijinjing", idioma:"EN", t:"Qigong Yi Jin Jing - Qigong Muscle Tendon Change Classic", c:"Qigong with Kseny", nota:"Demostración."},
+ {id:"PqxNQmdcp1w", g:"Evidencia y taichi", idioma:"EN", t:"Traditional Tai Chi Elements", c:"Harvard Health Publishing", nota:"Canal de una publicación médica universitaria."},
+ {id:"JxpEyhDadrY", g:"Evidencia y taichi", idioma:"EN", t:"Tai Chi for Health Video - Brigham and Women's Hospital", c:"Brigham And Women's Hospital", nota:"Vídeo de un hospital."},
+ {id:"YfvCaYNOQSY", g:"Evidencia y taichi", idioma:"EN", t:"Dr. Peter Wayne and Dr. Gloria Yeh on the Science of Tai Chi and Qigong", c:"TaichiExaminer", nota:"Charla con el autor del libro de Harvard."},
+ {id:"2SfOcPOv82c", g:"Evidencia y taichi", idioma:"EN", t:"Dr. Peter Wayne from Harvard University Topic: Tai Chi for Fall Prevention in Older Adults", c:"Taiji Science Federation", nota:"Sobre caídas."},
+ {id:"KkVy7O4Dx_8", g:"Evidencia y taichi", idioma:"EN", t:"Qigong Experiential with Peter Wayne, PhD", c:"Osher Collaborative", nota:"Sesión práctica guiada por Wayne."}
+];
+
+window.CRITERIOS_VIDEO = [
+ "¿Dice de qué versión habla (CHQA, Cohen, otra) y coincide con tu libro?",
+ "¿Se ve el cuerpo entero y los pies? ¿Hay vista lateral o de espalda?",
+ "¿Va despacio y explica los errores frecuentes, o solo muestra?",
+ "¿Habla de respiración natural y sin retener el aire?",
+ "¿Respeta la regla del 70 % y hace avisos de seguridad?",
+ "¿Promete curaciones o cambios en órganos? Si es así, ¿cita estudios? Si no, trátalo como publicidad.",
+ "¿Pide dinero, un curso o un secreto? Aplica la desconfianza por defecto.",
+ "¿El profesor tiene formación y trayectoria que puedas comprobar fuera de su propio canal?"
+];
+
+window.GLOSARIO = [
+ ["Baduanjin","Ocho piezas de brocado. Serie de ocho ejercicios de pie, muy extendida como qigong de salud."],
+ ["Yijinjing","Clásico del cambio de músculos y tendones. En la versión CHQA, doce ejercicios con torsiones y flexiones de columna."],
+ ["CHQA","Asociación China de Qigong para la Salud. Estandarizó las versiones modernas de Baduanjin y Yijinjing."],
+ ["Qi","Aliento, energía vital en el marco chino. Sin medición científica como sustancia."],
+ ["Jing, qi, shen","Los «tres tesoros»: esencia, energía y espíritu."],
+ ["Dantian","«Campo de cinabrio»: tres centros (inferior, medio, superior). El inferior es el más trabajado."],
+ ["Meridiano (jingluo)","Canal por donde, según la medicina china, circula el qi. Sin estructura anatómica identificada."],
+ ["Du y Ren","Canales de la línea media: Du por la espalda, Ren por delante."],
+ ["Sanjiao","Triple calentador: concepto de la medicina china sin órgano equivalente."],
+ ["Chakra","Rueda. Centro de energía en tradiciones tántricas indias (siete en el modelo moderno)."],
+ ["Kundalini","En el tantra, energía enroscada en la base de la columna que asciende."],
+ ["Nei gong","«Trabajo interno»: proceso daoísta de transformación interior; avanzado, con profesor."],
+ ["Sung / song","Relajación activa y alargada."],
+ ["Kua","Pliegue de la ingle; punto de flexión de la cadera."],
+ ["Mingmen","«Puerta de la vida», zona lumbar entre las caderas (en la tradición)."],
+ ["Pose de caballo","Semisentadilla con pies más anchos que los hombros."],
+ ["Fascia","Tejido conectivo que envuelve músculos y órganos; objeto de investigación activa."],
+ ["Tensegridad","Modelo en que estructuras reparten tensión y compresión; aplicado al cuerpo como hipótesis."],
+ ["Propiocepción","Sentido de la posición del propio cuerpo."],
+ ["Interocepción","Percepción de señales internas del cuerpo (latido, respiración, tensión)."],
+ ["RR / SMD / g","Medidas de tamaño de efecto en estudios: riesgo relativo, diferencia media estandarizada, g de Hedges."],
+ ["GRADE","Sistema para valorar cuánta confianza dar a la evidencia (alta, moderada, baja, muy baja)."],
+ ["Metaanálisis","Estudio que combina resultados de varios ensayos."],
+ ["Ensayo aleatorizado","Estudio donde los participantes se asignan al azar a la práctica o a un control."],
+ ["Placebo / expectativa","Efecto de creer que algo funciona; en prácticas con movimiento es difícil de separar."]
+];
+
+window.LIBROS = [
+ "Chinese Health Qigong Association, Ba Duan Jin (ed. española, Pekín, 2008).",
+ "Chinese Health Qigong Association, Yi Jin Jing: Tendon-Muscle Strengthening Qigong Exercises (Singing Dragon, 2017).",
+ "Peter M. Wayne, The Harvard Medical School Guide to Tai Chi (Shambhala, 2013).",
+ "Thomas W. Myers, Anatomy Trains, 3.ª ed. (Elsevier, 2014).",
+ "Schleip y otros (eds.), Fascia in Sport and Movement (Handspring, 2015).",
+ "Damo Mitchell, A Comprehensive Guide to Daoist Nei Gong (Singing Dragon, 2018) y Daoist Nei Gong: The Philosophical Art of Change (2012).",
+ "Kenneth S. Cohen, The Way of Qigong (Ballantine, 1997).",
+ "Yang Jwing-Ming, The Root of Chinese Qigong y Qigong Meditation: Embryonic Breathing (YMAA)."
+];
