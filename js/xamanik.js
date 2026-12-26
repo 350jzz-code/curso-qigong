@@ -410,7 +410,7 @@ P.bitacora=()=>`<div class="crumb">Contrastar</div><h1>🧭 Bitácora de investi
  <h2>Fuentes (${BIT.length})</h2>
  <div class="tw"><table><tr><th>Fecha</th><th>Tipo</th><th>Fuente</th><th>Qué se leyó o vio de verdad</th><th>Qué se sacó</th><th>Pendiente / siguiente</th></tr>
  ${BIT.map(b=>`<tr><td>${esc(b[0])}</td><td>${esc(b[1])}</td><td><a href="${esc(b[3])}" target="_blank" rel="noopener">${esc(b[2])}</a></td><td>${esc(b[4])}</td><td>${esc(b[5])}</td><td>${esc(b[6])}</td></tr>`).join("")}</table></div>
- <h2>Libros de Xamanik</h2><p>Lectura parcial de cada uno; el detalle está en «Meditar y profundizar» y en la hoja del plan de estudio. El archivo de McGilchrist está roto y no se leyó.</p>`;
+ <h2>Libros de Xamanik</h2><p>Lectura parcial de cada uno; el detalle está en «Meditar y profundizar» y en la hoja del plan de estudio. El archivo de McGilchrist (The Master and His Emissary) estaba roto y el libro no se ha leído; el curso no toma nada de él y no cita sus tesis sobre los hemisferios.</p>`;
 
 /* ---------- avisos cruzados, navegación y fuentes ---------- */
 const resp=P.respiracion;
