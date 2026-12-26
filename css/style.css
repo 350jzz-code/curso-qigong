@@ -152,3 +152,10 @@ input,textarea,select{font-size:16px} /* evita el zoom automático de iOS */
 .banner{background:linear-gradient(120deg,color-mix(in srgb,var(--jade) 20%,var(--card)),var(--card));border:1px solid var(--jade);border-radius:var(--r);padding:16px 20px;margin:18px 0}
 .banner h3{margin:0 0 6px}
 .flame{font-size:2.4rem}
+
+/* ---- menú lateral en móvil: que haga scroll y se vea todo ---- */
+@media(max-width:960px){
+  nav.side.open{position:fixed;top:calc(57px + env(safe-area-inset-top));left:0;right:0;bottom:0;height:auto;max-height:calc(100dvh - 57px - env(safe-area-inset-top));overflow-y:scroll;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;z-index:70;padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+  body.menu-open{overflow:hidden}
+  nav.side.open a{min-height:44px}
+}

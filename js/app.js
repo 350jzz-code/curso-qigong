@@ -303,7 +303,7 @@ function route(){
  $("#view").innerHTML=fn(arg)+`<footer class="f">Curso personal de qigong y artes internas · Información educativa, no consejo médico · Contenido generado con ayuda de IA: contrástalo.</footer>`;
  $$("nav.side a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#/"+(key==="home"?"":key)||(key!=="home"&&a.getAttribute("href").startsWith("#/"+key))));
  window.scrollTo(0,0);
- $("nav.side").classList.remove("open");
+ $("nav.side").classList.remove("open");document.body.classList.remove("menu-open");
  updateMini();bind();if(key==="home")qi();
 }
 function updateMini(){const s=score();$("#mini").innerHTML=`<b>${s}</b>/80 · ${nivel(s).nombre} · ⚡${(window.QG&&window.QG.xpTotal)?window.QG.xpTotal():(S.xp||0)}`}
@@ -368,7 +368,7 @@ function init(){
  document.documentElement.dataset.theme=S.theme||"dark";
  buildNav();
  $("#theme").onclick=()=>{S.theme=S.theme==="light"?"dark":"light";document.documentElement.dataset.theme=S.theme;save()};
- $("#menu").onclick=()=>$("nav.side").classList.toggle("open");
+ $("#menu").onclick=()=>{const n=$("nav.side");n.classList.toggle("open");document.body.classList.toggle("menu-open",n.classList.contains("open"))};
  const q=$("#q");q.oninput=()=>doSearch(q.value);q.onfocus=()=>doSearch(q.value);
  document.addEventListener("click",e=>{if(!e.target.closest(".search"))$("#results").style.display="none"});
  addEventListener("keydown",e=>{if(e.key==="/"&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();q.focus()}});
