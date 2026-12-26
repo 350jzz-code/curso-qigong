@@ -1,0 +1,17 @@
+:root{--bg:#10170f;--card:#1a2418;--ink:#eee9d8;--mut:#a9b49c;--acc:#d6b25e;--g:#7fbf7a;--r:#e07a6a;--b:#6aa6d8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,serif;padding-bottom:env(safe-area-inset-bottom)}
+a{color:var(--acc)}.top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;position:sticky;top:0;background:#0c120bee;backdrop-filter:blur(6px);z-index:5;border-bottom:1px solid #2b3a28}
+.logo{font-weight:700;text-decoration:none;color:var(--ink)}.lvl{font:600 13px system-ui;color:var(--acc)}
+main{max-width:760px;margin:0 auto;padding:18px 16px 40px}h1{font-size:30px;line-height:1.2}h2{margin-top:1.6em;color:var(--acc)}
+.card{background:var(--card);border:1px solid #2b3a28;border-radius:14px;padding:16px;margin:14px 0}
+.choice{display:block;width:100%;text-align:left;background:#22301f;color:var(--ink);border:1px solid #3a4d36;border-radius:12px;padding:13px 15px;margin:10px 0;font:inherit;cursor:pointer}
+.choice:hover{border-color:var(--acc)}.choice small{display:block;color:var(--mut);font:13px system-ui}
+.btn{background:var(--acc);color:#1b1608;border:0;border-radius:10px;padding:10px 16px;font:600 15px system-ui;cursor:pointer}.btn.sec{background:#2b3a28;color:var(--ink)}
+.tag{font:12px system-ui;border-radius:6px;padding:1px 6px;margin-right:4px}.t-inv{background:#274a2a;color:var(--g)}.t-trad{background:#4a4220;color:var(--acc)}.t-no{background:#4a2622;color:var(--r)}.t-seg{background:#4a2622;color:#ffb3a6}
+.warn{border-left:4px solid var(--r);background:#2a1a17;padding:10px 14px;border-radius:8px;margin:12px 0;font:15px/1.5 system-ui}
+.bar{height:10px;background:#22301f;border-radius:6px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--g),var(--acc))}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}.node{background:var(--card);border:1px solid #2b3a28;border-radius:12px;padding:12px;text-decoration:none;color:var(--ink)}
+.node.lock{opacity:.55}.node b{display:block}textarea,input,select{width:100%;background:#0e150d;color:var(--ink);border:1px solid #3a4d36;border-radius:10px;padding:10px;font:16px system-ui}
+.banner{background:#33401f;border:1px solid var(--acc);border-radius:12px;padding:12px 14px;margin:14px 0;font:15px system-ui}
+.hist{font:14px system-ui}.hist div{border-top:1px solid #2b3a28;padding:8px 0}.mut{color:var(--mut)}
+@media(max-width:480px){h1{font-size:25px}}
