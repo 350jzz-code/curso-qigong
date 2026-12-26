@@ -332,7 +332,7 @@ function bind(){
  $$(".node").forEach(n=>n.onclick=()=>{$$(".node").forEach(x=>x.classList.remove("on"));n.classList.add("on");const id=n.dataset.id;let h="";
   if(n.dataset.k==="ch"){const c=CHAKRAS.find(x=>x.id===id);h=`<h3 style="color:${c.col}">${c.nom} · ${c.es}</h3><p><small>${c.zona}</small></p><p>${tag("trad")} ${c.trad}</p><p>${tag("mine")} Relación: ${c.dant}</p><p>${tag("mine")} Movimientos: ${c.mov}</p><p>${tag("no")} No hay evidencia científica de que exista como estructura.</p>`}
   else{const d=DANTIAN.find(x=>x.id===id);h=`<h3 style="color:var(--gold)">${d.nom}</h3><p><small>${d.zona}</small></p><p>${tag("trad")} ${d.txt}</p><p>${tag("no")} Sin correlato anatómico demostrado.</p>`}
-  $("#bpanel").innerHTML=h});
+  $("#bpanel").innerHTML=h+(window.fichaMapa?window.fichaMapa(id):"")});
  $$("#layers .chip").forEach(c=>c.onclick=()=>{c.classList.toggle("on");const m={chk:".gchk",dan:".gdan",flu:".gflu"}[c.dataset.l];$(m).style.display=c.classList.contains("on")?"":"none"});
  (window.QG.hooks||[]).forEach(h=>h());
 }
