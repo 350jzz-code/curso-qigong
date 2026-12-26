@@ -411,6 +411,7 @@ P.bitacora=()=>`<div class="crumb">Contrastar</div><h1>🧭 Bitácora de investi
 /* ---------- avisos cruzados, navegación y fuentes ---------- */
 const resp=P.respiracion;
 P.respiracion=(a)=>resp(a)+`<div class="callout violet"><b class="t">Más</b>Wim Hof, frío, música y respiración holotrópica (con sus riesgos): <a href="#/breathwork">Respiración, Wim Hof y frío</a>.</div>`;
+Q.NAV.unshift(["Libro-aventura",[["historia/","Raíces del Aliento (la historia)","🌳"]]]);
 Q.NAV.push(["Profundizar",[["#/profundizar","Meditar y profundizar","🔭"],["#/ruta_profunda","Ruta de 6 semanas","🧭"],["#/suenos","Sueños","🌙"],["#/sentir","El cuerpo que siente","🫀"],["#/canales","Canales y órganos","🌿"],["#/alimentacion","Alimentación y plantas","🥗"],["#/respirar","Respiración básica","🌬️"],["#/breathwork","Respiración, Wim Hof y frío","🌬️"],["#/recursos","Recursos contrastados","🔎"],["#/bitacora","Bitácora de investigación","🧭"]]]);
 if(window.LIBROS) window.LIBROS.push("Lectura parcial para «Meditar y profundizar»: Castaneda (13 libros), Grof, Grinberg, Eliade, Jung y colaboradores (El hombre y sus símbolos), Bardon, Wilber, Nisargadatta, Ramana Maharshi, Watts, Gibran, Singer, Damasio, Metzinger, Brewer, Newberg y Waldman, Hadot y otros ensayos de filosofía.");
 })();
