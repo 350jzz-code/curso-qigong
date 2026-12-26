@@ -293,6 +293,7 @@ P.recursos=()=>`<div class="crumb">Contrastar</div><h1>🔎 Recursos contrastado
   <li>${tag("no")} <b>Hipótesis, sin demostrar:</b> que respirar rápido o retener el aire libere DMT en humanos; que la pineal sea su fuente principal; que cause sueños, el nacimiento o las experiencias cercanas a la muerte. Los propios autores lo presentan como especulación.</li>
   <li>${tag("mine")} Lectura mía: lo que sienten quienes hacen estas respiraciones se explica por el cambio de CO₂ y la atención sostenida; que el DMT participe es posible, pero nadie lo ha medido en humanos respirando.</li>
  </ul>
+ <p><small>Histórico del trabajo: <a href="#/bitacora">Bitácora (histórico)</a>, con cuánto se leyó de cada fuente.</small></p>
  <h2>Los vídeos que me pasaste (29)</h2>
  <p>Llevo <b>26 de 29</b> con transcripción leída (completa o casi, cada fila lo dice); del resto solo tengo título, canal, vistas y duración. Los voy leyendo por tandas. Enlazo los que valen; los de práctica guiada llevan avisos visibles. Criterio de J: enfoque integrador, no descarto por falta de respaldo científico, pero lo etiqueto.</p>
  <div class="tw"><table><tr><th>Vídeo</th><th>Canal · vistas · min</th><th>Qué leí de verdad</th><th>Veredicto</th></tr>
@@ -411,7 +412,14 @@ P.bitacora=()=>`<div class="crumb">Contrastar</div><h1>🧭 Bitácora de investi
 /* ---------- avisos cruzados, navegación y fuentes ---------- */
 const resp=P.respiracion;
 P.respiracion=(a)=>resp(a)+`<div class="callout violet"><b class="t">Más</b>Wim Hof, frío, música y respiración holotrópica (con sus riesgos): <a href="#/breathwork">Respiración, Wim Hof y frío</a>.</div>`;
-Q.NAV.unshift(["Libro-aventura",[["https://350jzz-code.github.io/raices-del-aliento/","Raíces del Aliento (la historia)","🌳"]]]);
-Q.NAV.push(["Profundizar",[["#/profundizar","Meditar y profundizar","🔭"],["#/ruta_profunda","Ruta de 6 semanas","🧭"],["#/suenos","Sueños","🌙"],["#/sentir","El cuerpo que siente","🫀"],["#/canales","Canales y órganos","🌿"],["#/alimentacion","Alimentación y plantas","🥗"],["#/respirar","Respiración básica","🌬️"],["#/breathwork","Respiración, Wim Hof y frío","🌬️"],["#/recursos","Recursos contrastados","🔎"],["#/bitacora","Bitácora de investigación","🧭"]]]);
+Q.NAV.splice(0,Q.NAV.length,
+ ["Introducción",[["#/","Inicio"],["#/ruta","Ruta 0→80"],["#/plan","Plan de 16 semanas"],["#/seguridad","Seguridad"],["#/instalar","Instalar y copia"]]],
+ ["Práctica",[["#/sesion","Sesión de hoy"],["#/baduanjin","Baduanjin · 8 piezas"],["#/yijinjing","Yijinjing · 12 formas"],["#/respirar","Respiración básica"],["#/diario","Diario y experimento"]]],
+ ["Fundamentos",[["#/lecciones","Diez mini-lecciones"],["#/fundamentos","Qi, dantian y meridianos"],["#/mapa","Mapa del cuerpo"],["#/cuerpo","Cuerpo y fascias"],["#/respiracion","Respiración y presencia"],["#/canales","Canales y órganos"],["#/sentir","El cuerpo que siente"]]],
+ ["Profundización",[["#/profundizar","Meditar y profundizar"],["#/ruta_profunda","Ruta de 6 semanas"],["#/suenos","Sueños"],["#/breathwork","Respiración, Wim Hof y frío"],["#/alimentacion","Alimentación y plantas"]]],
+ ["Evidencia y fuentes",[["#/evidencia","Evidencia"],["#/investigar","Por investigar"],["#/recursos","Recursos contrastados"],["#/videos","Vídeos y fotos"],["#/fuentes","Fuentes"],["#/glosario","Glosario"]]],
+ ["Autoevaluación",[["#/quiz","Quiz por temas"],["#/mitos","¿Mito o realidad?"],["#/logros","Logros y XP"]]],
+ ["Edición narrativa",[["https://350jzz-code.github.io/raices-del-aliento/","Raíces del Aliento ↗"]]]
+);
 if(window.LIBROS) window.LIBROS.push("Lectura parcial para «Meditar y profundizar»: Castaneda (13 libros), Grof, Grinberg, Eliade, Jung y colaboradores (El hombre y sus símbolos), Bardon, Wilber, Nisargadatta, Ramana Maharshi, Watts, Gibran, Singer, Damasio, Metzinger, Brewer, Newberg y Waldman, Hadot y otros ensayos de filosofía.");
 })();

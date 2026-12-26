@@ -301,15 +301,15 @@ function route(){
  const [name,arg]=h.split("/");
  const key=name||"home";
  const fn=PAGES[key]||PAGES.home;
- $("#view").innerHTML=fn(arg)+`<footer class="f">Curso personal de qigong y artes internas · Información educativa, no consejo médico · Contenido generado con ayuda de IA: contrástalo.</footer>`;
+ $("#view").innerHTML=fn(arg)+`<footer class="f">Curso de qigong y artes internas · Información educativa, no consejo médico · Contenido generado con ayuda de IA: contrástalo.</footer>`;
  $$("nav.side a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#/"+(key==="home"?"":key)||(key!=="home"&&a.getAttribute("href").startsWith("#/"+key))));
  window.scrollTo(0,0);
- $("nav.side").classList.remove("open");document.body.classList.remove("menu-open");
+ $$("nav.side details.ng").forEach(d=>{if(d.querySelector("a.on"))d.open=true});$("nav.side").classList.remove("open");document.body.classList.remove("menu-open");
  updateMini();bind();if(key==="home")qi();
 }
 function updateMini(){const s=score();$("#mini").innerHTML=`<b>${s}</b>/80 · ${nivel(s).nombre} · ⚡${(window.QG&&window.QG.xpTotal)?window.QG.xpTotal():(S.xp||0)}`}
 function buildNav(){
- $("nav.side").innerHTML=NAV.map(g=>`<h4>${g[0]}</h4>${g[1].map(l=>`<a href="${l[0]}">${l[2]} ${l[1]}</a>`).join("")}`).join("");
+ $("nav.side").innerHTML=NAV.map((g,i)=>`<details class="ng" data-g="${i}"><summary>${g[0]}</summary>${g[1].map(l=>`<a href="${l[0]}">${l[1]}</a>`).join("")}</details>`).join("");
 }
 
 /* ---------- eventos ---------- */
