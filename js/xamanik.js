@@ -234,9 +234,41 @@ P.recursos=()=>`<div class="crumb">Contrastar</div><h1>🔎 Recursos contrastado
  <ul><li>Willoughby Britton con Scott Carney (1 h 25): titular sensacionalista; sin leer.</li><li>Teresa Menchén, «Baduanjin – Las 8 piezas del brocado de seda»: sigue la versión de la Asociación China de Qigong, la del curso.</li></ul></div>
  ${SEG}`;
 
+
+/* ---------- Bitácora de investigación ---------- */
+const BIT=[
+ // [fecha, tipo, fuente, enlace, leído de verdad, qué se sacó, pendiente / siguiente]
+ ["26-dic","Estudio","Britton y cols. 2021, efectos adversos de la meditación","https://pmc.ncbi.nlm.nih.gov/articles/PMC8845498","Texto abierto por extracción automática (~100.000 de 120.000 caracteres)","Señales de aviso y regla de empezar corto","Contrastar con la revisión de Farias 2020 (no abierta)"],
+ ["26-dic","Estudio","Kox y cols. 2014, método Wim Hof y respuesta inmune","https://pmc.ncbi.nlm.nih.gov/articles/PMC4034215","Texto abierto por extracción automática","Qué midió y sus límites (12 frente a 12 hombres sanos)","Buscar estudios de seguimiento"],
+ ["26-dic","Revisión","Zou y cols. 2017, Baduanjin (19 ensayos)","https://pmc.ncbi.nlm.nih.gov/articles/PMC5359459","Texto abierto por extracción automática","Resultados favorables en sueño, equilibrio y tensión; límites","Revisiones más recientes (dolor, EPOC)"],
+ ["26-dic","Revisión","Zaccaro y cols. 2018, respiración lenta","https://pmc.ncbi.nlm.nih.gov/articles/PMC6137615","Texto abierto por extracción automática","Respiración por debajo de ~10/min y variabilidad cardiaca","Metaanálisis más recientes"],
+ ["26-dic","Ensayo","Balban y cols. 2023, suspiro cíclico","https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947","Texto abierto por extracción automática","Cinco minutos al día durante 28 días; límites","Replicaciones"],
+ ["26-dic","Revisión","Almahayni y Hammond 2024, método Wim Hof","https://pmc.ncbi.nlm.nih.gov/articles/PMC10936795","Parcial (~100.000 de 120.000 caracteres)","Calidad muy baja, inflamación más consistente","Leer el resto sobre efectos adversos"],
+ ["26-dic","Revisión","Mütze y cols. 2025, pranayama en salud mental","https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1616996/full","Solo el resumen extraído de la página","Efectos adversos más frecuentes con respiración rápida","Leer el texto completo"],
+ ["26-dic","Vídeo (charla)","Judson Brewer, TED «A simple way to break a bad habit»","https://www.ted.com/talks/judson_brewer_a_simple_way_to_break_a_bad_habit","Transcripción completa en ted.com. No he visto el vídeo con imagen","Ejercicio de curiosidad ante un impulso","Contrastar «el doble de eficaz» con su artículo de 2011"],
+ ["26-dic","Entrevista","Willoughby Britton con Tim Ferriss (2023)","https://tim.blog/2023/11/23/dr-willoughby-britton-transcript/","Transcripción escrita, ~85-90 %. No he visto el vídeo","Señales de aviso y riesgo de retiros intensos","Leer el tramo final (no esencial)"],
+ ["26-dic","Podcast","Willoughby Britton, Mind & Life Institute (2021)","https://podcast.mindandlife.org/wp-content/uploads/2021/10/WilloughbyBritton_transcript.pdf","Transcripción en PDF completa. No he visto el vídeo","Qué se sabe y qué no de los efectos adversos","—"],
+ ["26-dic","Revisión","Ingendoh y cols. 2023, pulsos binaurales (14 estudios)","https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548","Texto abierto por extracción automática (~100.000 caracteres)","Resultado dividido: 5 a favor, 8 en contra, 1 mixto","Leer el metaanálisis de 2018 (Garcia-Argibay)"],
+ ["26-dic","Revisión","Mirmohamadi y cols. 2024, pulsos binaurales","https://pmc.ncbi.nlm.nih.gov/articles/PMC11367212/","Texto abierto por extracción automática (parcial)","Volumen bajo y consulta ante epilepsia","—"],
+ ["26-dic","Guía oficial","OMS: reducir sal, lumbalgia crónica","https://www.who.int/news-room/fact-sheets/detail/salt-reduction","Páginas oficiales leídas","Menos de 2.000 mg de sodio al día; guía de dolor lumbar","—"],
+ ["26-dic","Fichas oficiales","NIH-ODS potasio y magnesio; EMA (manzanilla, menta, jengibre, valeriana, melisa, tomillo, salvia, ortiga); NCCIH ginseng y astrágalo; revisión de regaliz","https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/","Fichas leídas por extracción automática","Cifras y precauciones de la página de Alimentación y plantas","Proteína, tila, hinojo, goji, etc. sin verificar"],
+ ["26-dic","Estudio","Revisión de natación en agua fría (2020) y AHA sobre inmersión en agua fría","https://www.heart.org/en/news/2022/12/09/youre-not-a-polar-bear-the-plunge-into-cold-water-comes-with-risks","Resúmenes leídos","Riesgos y reglas del frío","—"],
+ ["26-dic","Vídeo (búsquedas)","Resultados de YouTube sobre Brewer, Britton y Baduanjin","https://www.youtube.com/","SOLO la página de resultados (título, canal, vistas, capítulos)","Lista de candidatos","Transcripciones: Carney (382 K), Teresa Menchén (versión CHQA), Shaolin Temple Europe"],
+ ["26-dic","Estudio","Farias y cols. 2020, efectos adversos en meditación","https://pubmed.ncbi.nlm.nih.gov/32820538/","NO LEÍDO: PubMed pidió comprobación humana","—","Leerlo por otra vía"],
+ ["26-dic","Web oficial","NCCIH: taichi y qigong en profundidad","https://www.nccih.nih.gov/health/tai-chi-and-qigong-in-depth","NO LEÍDO: error de acceso","—","Reintentar o leerlo a mano"]
+];
+P.bitacora=()=>`<div class="crumb">Contrastar</div><h1>🧭 Bitácora de investigación</h1>
+ <p class="lead">Aquí se ve qué fuentes he consultado, qué leí o vi de verdad y qué falta. Se actualiza con cada tanda. Lo que dice «no leído» no cuenta como analizado.</p>
+ ${callout("Reglas","Las visualizaciones miden alcance, no calidad. «Extracción automática» significa que una herramienta me devolvió el texto de la página; en artículos largos, solo la primera parte. Nada de lo que esté aquí se da por verificado si no figura como leído.","gold")}
+ <h2>Siguiente tanda</h2><div class="card"><ol><li>Respiración básica: tipos, finalidad y tiempos, con estudios.</li><li>Wim Hof y frío: efectos adversos y más estudios.</li><li>Pulsos binaurales: leer el metaanálisis de 2018.</li><li>Grof y respiración holotrópica: buscar fuentes (el libro específico no está disponible).</li></ol></div>
+ <h2>Fuentes (${BIT.length})</h2>
+ <div class="tw"><table><tr><th>Fecha</th><th>Tipo</th><th>Fuente</th><th>Qué se leyó o vio de verdad</th><th>Qué se sacó</th><th>Pendiente / siguiente</th></tr>
+ ${BIT.map(b=>`<tr><td>${esc(b[0])}</td><td>${esc(b[1])}</td><td><a href="${esc(b[3])}" target="_blank" rel="noopener">${esc(b[2])}</a></td><td>${esc(b[4])}</td><td>${esc(b[5])}</td><td>${esc(b[6])}</td></tr>`).join("")}</table></div>
+ <h2>Libros de Xamanik</h2><p>Lectura parcial de cada uno; el detalle está en «Meditar y profundizar» y en la hoja del plan de estudio. El archivo de McGilchrist está roto y no se leyó.</p>`;
+
 /* ---------- avisos cruzados, navegación y fuentes ---------- */
 const resp=P.respiracion;
 P.respiracion=(a)=>resp(a)+`<div class="callout violet"><b class="t">Más</b>Wim Hof, frío, música y respiración holotrópica (con sus riesgos): <a href="#/breathwork">Respiración, Wim Hof y frío</a>.</div>`;
-Q.NAV.push(["Profundizar",[["#/profundizar","Meditar y profundizar","🔭"],["#/suenos","Sueños","🌙"],["#/sentir","El cuerpo que siente","🫀"],["#/canales","Canales y órganos","🌿"],["#/alimentacion","Alimentación y plantas","🥗"],["#/breathwork","Respiración, Wim Hof y frío","🌬️"],["#/recursos","Recursos contrastados","🔎"]]]);
+Q.NAV.push(["Profundizar",[["#/profundizar","Meditar y profundizar","🔭"],["#/suenos","Sueños","🌙"],["#/sentir","El cuerpo que siente","🫀"],["#/canales","Canales y órganos","🌿"],["#/alimentacion","Alimentación y plantas","🥗"],["#/breathwork","Respiración, Wim Hof y frío","🌬️"],["#/recursos","Recursos contrastados","🔎"],["#/bitacora","Bitácora de investigación","🧭"]]]);
 if(window.LIBROS) window.LIBROS.push("Lectura parcial para «Meditar y profundizar»: Castaneda (13 libros), Grof, Grinberg, Eliade, Jung y colaboradores (El hombre y sus símbolos), Bardon, Wilber, Nisargadatta, Ramana Maharshi, Watts, Gibran, Singer, Damasio, Metzinger, Brewer, Newberg y Waldman, Hadot y otros ensayos de filosofía.");
 })();
