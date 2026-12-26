@@ -235,6 +235,26 @@ P.recursos=()=>`<div class="crumb">Contrastar</div><h1>🔎 Recursos contrastado
  ${SEG}`;
 
 
+
+/* ---------- Respiración básica ---------- */
+P.respirar=()=>`<div class="crumb">Practicar</div><h1>🌬️ Respiración básica</h1>
+ <p class="lead">Tipos de respiración suave, para qué sirven, cuánto tiempo y cómo progresar. Todo sin retener el aire ni forzar.</p>
+ ${LEYENDA}
+ <h2>Qué dice la investigación</h2>
+ <div class="card"><p>${tag("inv")} Una revisión narrativa define respiración lenta como 4 a 10 respiraciones por minuto (lo habitual en adultos es 10-20). Hacia 6 por minuto se describen la mayor variabilidad cardiaca y sensibilidad del barorreflejo, aunque el punto óptimo varía de una persona a otra; varios estudios hallaron menor tensión media. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5709795" target="_blank" rel="noopener">Russo y cols., Breathe, 2017</a>. Aviso de los autores: los efectos a largo plazo están poco estudiados, y si se baja el ritmo sin aumentar el volumen puede subir el CO₂, es decir, que importa respirar sin quedarse corto.</p>
+ <p>${tag("inv")} Una revisión de la respiración diafragmática (10 revisiones sistemáticas y 15 ensayos) concluye que puede reducir el estrés fisiológico y psicológico, con tiempos de 4 a 8 segundos por fase, estudios de 4 a 6 semanas (algunos de 8 semanas a 6 meses) y calidad de evidencia en general pobre. Puede empeorar la falta de aire en EPOC grave. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7602530" target="_blank" rel="noopener">Hamasaki, Medicines, 2020</a>.</p>
+ <p>${tag("inv")} Más estudios en <a href="#/recursos">Recursos contrastados</a> (Zaccaro 2018, Balban 2023, Mütze 2025).</p></div>
+ <h2>Cuatro formas suaves</h2>
+ <div class="grid">
+ <div class="card"><h3>1. Respiración natural atenta</h3><p><b>Para qué:</b> aprender a notar sin cambiar. <b>Cómo:</b> sentado o tumbado, atención al aire en la nariz o al abdomen, sin modificarlo. <b>Tiempo:</b> 3-5 minutos. ${tag("mine")}</p></div>
+ <div class="card"><h3>2. Abdominal (diafragmática)</h3><p><b>Para qué:</b> soltar tensión y bajar el ritmo. <b>Cómo:</b> una mano en el abdomen y otra en el pecho; al inhalar por la nariz se mueve más el abdomen; exhalar sin vaciar del todo. <b>Tiempo:</b> 5 minutos, 1-2 veces al día. ${tag("inv")} (calidad de evidencia pobre)</p></div>
+ <div class="card"><h3>3. Lenta con exhalación algo más larga</h3><p><b>Para qué:</b> calma. <b>Cómo:</b> por la nariz, unos 4 segundos inhalando y 5-6 exhalando, sin esfuerzo. Si notas mareo, hormigueo o ansia de aire, vuelve a tu ritmo natural. No hace falta llegar a 6 por minuto. <b>Tiempo:</b> 3-5 minutos. ${tag("inv")}</p></div>
+ <div class="card"><h3>4. Suspiro cíclico</h3><p><b>Para qué:</b> bajar la activación en pocos minutos. <b>Cómo (descripción general, no he verificado el protocolo exacto del estudio):</b> una inhalación por la nariz, un pequeño sorbo extra de aire y una exhalación larga y suave. Sin retener. <b>Tiempo:</b> 5 minutos al día; el ensayo duró 28 días. ${tag("inv")} (exploratorio)</p></div></div>
+ <h2>Cómo progresar</h2>
+ <div class="card"><ol><li>Semanas 1-2: natural atenta y abdominal, 3-5 minutos al día, después de la sesión de movimiento.</li><li>Semanas 3-4: añadir la lenta con exhalación más larga.</li><li>Cuando te resulte cómoda, probar el suspiro cíclico.</li><li>Sube el tiempo, no la intensidad. Si algo te resulta incómodo, vuelve al paso anterior.</li></ol><p>${tag("mine")} Es una pauta mía de progresión prudente; las revisiones no fijan tiempos exactos.</p></div>
+ <div class="callout warn"><b class="t">Cuándo parar</b>Mareo, hormigueo, opresión en el pecho o falta de aire: respira natural y para. Con asma, EPOC, problemas cardiacos, embarazo o ansiedad intensa que empeora al fijarte en la respiración, consulta antes. No se retiene el aire ni se respira rápido y profundo en este curso.</div>
+ <div class="pager"><a href="#/breathwork">Wim Hof, frío y música →</a><a href="#/respiracion">Respiración y presencia</a></div>${SEG}`;
+
 /* ---------- Bitácora de investigación ---------- */
 const BIT=[
  // [fecha, tipo, fuente, enlace, leído de verdad, qué se sacó, pendiente / siguiente]
@@ -248,6 +268,8 @@ const BIT=[
  ["26-dic","Vídeo (charla)","Judson Brewer, TED «A simple way to break a bad habit»","https://www.ted.com/talks/judson_brewer_a_simple_way_to_break_a_bad_habit","Transcripción completa en ted.com. No he visto el vídeo con imagen","Ejercicio de curiosidad ante un impulso","Contrastar «el doble de eficaz» con su artículo de 2011"],
  ["26-dic","Entrevista","Willoughby Britton con Tim Ferriss (2023)","https://tim.blog/2023/11/23/dr-willoughby-britton-transcript/","Transcripción escrita, ~85-90 %. No he visto el vídeo","Señales de aviso y riesgo de retiros intensos","Leer el tramo final (no esencial)"],
  ["26-dic","Podcast","Willoughby Britton, Mind & Life Institute (2021)","https://podcast.mindandlife.org/wp-content/uploads/2021/10/WilloughbyBritton_transcript.pdf","Transcripción en PDF completa. No he visto el vídeo","Qué se sabe y qué no de los efectos adversos","—"],
+ ["26-dic","Revisión","Russo y cols. 2017, fisiología de la respiración lenta","https://pmc.ncbi.nlm.nih.gov/articles/PMC5709795","Texto abierto por extracción automática (~100.000 de 120.000 caracteres; referencias 1-80)","Definición de respiración lenta, ritmo hacia 6/min, aviso sobre CO₂","Estudios de práctica sostenida (escasos)"],
+ ["26-dic","Revisión","Hamasaki 2020, respiración diafragmática","https://pmc.ncbi.nlm.nih.gov/articles/PMC7602530","Texto abierto por extracción automática (~100.000 caracteres)","Tiempos de 4-8 s por fase, estudios de 4-6 semanas, calidad pobre","Leer la revisión de Hopper 2019 (PubMed no abre)"],
  ["26-dic","Revisión","Ingendoh y cols. 2023, pulsos binaurales (14 estudios)","https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548","Texto abierto por extracción automática (~100.000 caracteres)","Resultado dividido: 5 a favor, 8 en contra, 1 mixto","Leer el metaanálisis de 2018 (Garcia-Argibay)"],
  ["26-dic","Revisión","Mirmohamadi y cols. 2024, pulsos binaurales","https://pmc.ncbi.nlm.nih.gov/articles/PMC11367212/","Texto abierto por extracción automática (parcial)","Volumen bajo y consulta ante epilepsia","—"],
  ["26-dic","Guía oficial","OMS: reducir sal, lumbalgia crónica","https://www.who.int/news-room/fact-sheets/detail/salt-reduction","Páginas oficiales leídas","Menos de 2.000 mg de sodio al día; guía de dolor lumbar","—"],
@@ -260,7 +282,7 @@ const BIT=[
 P.bitacora=()=>`<div class="crumb">Contrastar</div><h1>🧭 Bitácora de investigación</h1>
  <p class="lead">Aquí se ve qué fuentes he consultado, qué leí o vi de verdad y qué falta. Se actualiza con cada tanda. Lo que dice «no leído» no cuenta como analizado.</p>
  ${callout("Reglas","Las visualizaciones miden alcance, no calidad. «Extracción automática» significa que una herramienta me devolvió el texto de la página; en artículos largos, solo la primera parte. Nada de lo que esté aquí se da por verificado si no figura como leído.","gold")}
- <h2>Siguiente tanda</h2><div class="card"><ol><li>Respiración básica: tipos, finalidad y tiempos, con estudios.</li><li>Wim Hof y frío: efectos adversos y más estudios.</li><li>Pulsos binaurales: leer el metaanálisis de 2018.</li><li>Grof y respiración holotrópica: buscar fuentes (el libro específico no está disponible).</li></ol></div>
+ <h2>Siguiente tanda</h2><div class="card"><ol><li>✓ Hecha: respiración básica (página «Respiración básica»).</li><li>Wim Hof y frío: efectos adversos y más estudios.</li><li>Pulsos binaurales: leer el metaanálisis de 2018.</li><li>Grof y respiración holotrópica: buscar fuentes (el libro específico no está disponible).</li></ol></div>
  <h2>Fuentes (${BIT.length})</h2>
  <div class="tw"><table><tr><th>Fecha</th><th>Tipo</th><th>Fuente</th><th>Qué se leyó o vio de verdad</th><th>Qué se sacó</th><th>Pendiente / siguiente</th></tr>
  ${BIT.map(b=>`<tr><td>${esc(b[0])}</td><td>${esc(b[1])}</td><td><a href="${esc(b[3])}" target="_blank" rel="noopener">${esc(b[2])}</a></td><td>${esc(b[4])}</td><td>${esc(b[5])}</td><td>${esc(b[6])}</td></tr>`).join("")}</table></div>
@@ -269,6 +291,6 @@ P.bitacora=()=>`<div class="crumb">Contrastar</div><h1>🧭 Bitácora de investi
 /* ---------- avisos cruzados, navegación y fuentes ---------- */
 const resp=P.respiracion;
 P.respiracion=(a)=>resp(a)+`<div class="callout violet"><b class="t">Más</b>Wim Hof, frío, música y respiración holotrópica (con sus riesgos): <a href="#/breathwork">Respiración, Wim Hof y frío</a>.</div>`;
-Q.NAV.push(["Profundizar",[["#/profundizar","Meditar y profundizar","🔭"],["#/suenos","Sueños","🌙"],["#/sentir","El cuerpo que siente","🫀"],["#/canales","Canales y órganos","🌿"],["#/alimentacion","Alimentación y plantas","🥗"],["#/breathwork","Respiración, Wim Hof y frío","🌬️"],["#/recursos","Recursos contrastados","🔎"],["#/bitacora","Bitácora de investigación","🧭"]]]);
+Q.NAV.push(["Profundizar",[["#/profundizar","Meditar y profundizar","🔭"],["#/suenos","Sueños","🌙"],["#/sentir","El cuerpo que siente","🫀"],["#/canales","Canales y órganos","🌿"],["#/alimentacion","Alimentación y plantas","🥗"],["#/respirar","Respiración básica","🌬️"],["#/breathwork","Respiración, Wim Hof y frío","🌬️"],["#/recursos","Recursos contrastados","🔎"],["#/bitacora","Bitácora de investigación","🧭"]]]);
 if(window.LIBROS) window.LIBROS.push("Lectura parcial para «Meditar y profundizar»: Castaneda (13 libros), Grof, Grinberg, Eliade, Jung y colaboradores (El hombre y sus símbolos), Bardon, Wilber, Nisargadatta, Ramana Maharshi, Watts, Gibran, Singer, Damasio, Metzinger, Brewer, Newberg y Waldman, Hadot y otros ensayos de filosofía.");
 })();
