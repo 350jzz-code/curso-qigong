@@ -58,7 +58,7 @@ PAGES.home=()=>{
  <div class="card"><p>${tag("inv")} Hay estudios publicados. Aun así, digo cuántos y qué límites tienen.</p><p>${tag("trad")} Es el marco de la tradición (qi, meridianos, dantian). Lo explico como lo cuenta la tradición, sin darlo por cierto.</p><p>${tag("no")} No hay pruebas o hay motivos para dudar.</p><p>${tag("mine")} Mi propia lectura o inferencia al relacionar fuentes: sirve de mapa, no de hecho.</p><p>${tag("seg")} Aviso de seguridad.</p></div>
  <h2>Por dónde seguir</h2>
  <div class="grid">
-  <a class="tile" href="historia/"><b>🌳 Raíces del Aliento</b><p>El curso como libro-aventura: capítulos, raíces que eliges y una caja para escribir cómo te sientes hoy.</p></a>
+  <a class="tile" href="https://350jzz-code.github.io/raices-del-aliento/"><b>🌳 Raíces del Aliento</b><p>El curso como libro-aventura: capítulos, raíces que eliges y una caja para escribir cómo te sientes hoy.</p></a>
   <a class="tile" href="#/ruta"><b>🧭 Ruta 0→80</b><p>Siete pilares con criterios que marcas tú. Sin calendario: avanzas cuando cumples.</p></a>
   <a class="tile" href="#/mapa"><b>🧬 Mapa del cuerpo</b><p>Chakras, dantian, flujos de qi y movimientos relacionados en un cuerpo interactivo.</p></a>
   <a class="tile" href="#/evidencia"><b>🔬 Evidencia</b><p>Seis revisiones leídas y qué no se sostiene todavía.</p></a>
