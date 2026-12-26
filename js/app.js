@@ -34,7 +34,7 @@ const AVISO=callout("Seguridad","Movimiento suave, sin forzar y sin retener la r
 /* ---------- páginas ---------- */
 const PAGES={};
 const NAV=[
- ["Empezar",[["#/","Inicio","🏠"],["#/ruta","Ruta 0→80","🧭"],["#/plan","Plan de 16 semanas","🗓️"],["#/seguridad","Seguridad","🛡️"]]],
+ ["Empezar",[["#/","Inicio","🏠"],["#/ruta","Ruta 0→80","🧭"],["#/plan","Plan de 16 semanas","🗓️"],["#/seguridad","Seguridad","🛡️"],["#/instalar","Instalar en iPhone y copia","📲"]]],
  ["Practicar",[["#/sesion","Sesión de hoy (cronómetro)","⏱️"],["#/baduanjin","Baduanjin · 8 piezas","🌀"],["#/yijinjing","Yijinjing · 12 formas","🐉"],["#/diario","Diario y experimento","📓"]]],
  ["Entender",[["#/lecciones","Diez mini-lecciones","💡"],["#/fundamentos","Qi, dantian y meridianos","☯️"],["#/mapa","Mapa: chakras, flujos, cuerpo","🧬"],["#/cuerpo","Cuerpo y fascias","🦴"],["#/respiracion","Respiración y presencia","🌬️"]]],
  ["Jugar",[["#/quiz","Quiz por temas","🎯"],["#/mitos","¿Mito o realidad?","⚖️"],["#/logros","Logros y XP","🏆"]]],
@@ -293,7 +293,7 @@ PAGES.fuentes=()=>`<div class="crumb">Contrastar</div><h1>Fuentes</h1>
  <div class="callout gold"><b class="t">Rigor</b>Los libros tradicionales apenas citan estudios; sus afirmaciones de salud no se han tratado como pruebas. Las notas de estudio de cada libro están en la carpeta del proyecto.</div>
  <h2>Qué no he hecho</h2><p>No he visto los vídeos enteros, no he leído los artículos completos (solo los resúmenes) y no puedo ver tu postura.</p>`;
 
-window.QG={PAGES,get S(){return S},save,tag,callout,esc,route:()=>route(),$,$$,score,hooks:[],addXP(n){S.xp=(S.xp||0)+n;save();updateMini()}};
+window.QG={PAGES,NAV,get S(){return S},save,tag,callout,esc,route:()=>route(),$,$$,score,hooks:[],addXP(n){S.xp=(S.xp||0)+n;save();updateMini()}};
 /* ---------- router ---------- */
 function route(){
  const h=(location.hash||"#/").replace(/^#\/?/,"");
@@ -326,7 +326,7 @@ function bind(){
  $$("[data-deldia]").forEach(b=>b.onclick=()=>{if(confirm("¿Borrar esta entrada?")){S.diary.splice(+b.dataset.deldia,1);save();route()}});
  $$("[data-delmed]").forEach(b=>b.onclick=()=>{S.medidas.splice(+b.dataset.delmed,1);save();route()});
  const em=$("#expmd");if(em)em.onclick=()=>{const md=S.diary.map(d=>`### Fecha: ${d.fecha}\n- Fase y movimientos: ${d.fase||""} ${d.mov||""}\n- Minutos: ${d.min||""}\n- Qué he notado: ${d.noto||""}\n- Qué me ha costado: ${d.costo||""}\n- Molestias: ${d.mol||"ninguna"}\n- Para la próxima: ${d.prox||""}\n`).join("\n");navigator.clipboard.writeText(md).then(()=>alert("Copiado. Pégalo en curso_qigong.md"),()=>prompt("Copia el texto:",md))};
- const ej=$("#expjson");if(ej)ej.onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:"application/json"}));a.download="qigong-copia.json";a.click()};
+ const ej=$("#expjson");if(ej)ej.onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:"application/json"}));a.download="qigong-copia.json";a.click();S.lastBackup=Date.now();save()};
  const ij=$("#impjson");if(ij)ij.onchange=()=>{const f=ij.files[0];if(!f)return;f.text().then(t=>{try{S=Object.assign(S,JSON.parse(t));save();route()}catch(e){alert("Archivo no válido")}})};
  // mapa
  $$(".node").forEach(n=>n.onclick=()=>{$$(".node").forEach(x=>x.classList.remove("on"));n.classList.add("on");const id=n.dataset.id;let h="";
