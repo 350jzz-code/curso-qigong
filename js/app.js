@@ -16,6 +16,11 @@ function pilarScore(p){return p.items.reduce((a,i)=>a+(S.checks[i.id]?i.p:0),0)}
 function nivel(s){let n=NIVELES[0];NIVELES.forEach(x=>{if(s>=x.min)n=x});return n}
 
 /* ---------- piezas reutilizables ---------- */
+const BDJ_IMG={1:"b/b9",2:"1/17",3:"2/2b",4:"8/85",5:"2/2c",6:"6/64",7:"6/61",8:"b/b5"};
+function bdjPhoto(n,label){
+  const f="BaDuanJin_"+n+".jpg";
+  return `<figure><img src="https://upload.wikimedia.org/wikipedia/commons/${BDJ_IMG[n]}/${f}" alt="${esc(label)}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${esc(label)}. Foto orientativa de un momento de la pieza. © Alexander Callegari, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.es" target="_blank" rel="noopener">CC BY-SA 3.0 DE</a>, vía <a href="https://commons.wikimedia.org/wiki/File:${f}" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>`;
+}
 function photoSlot(path,label){
   return `<figure><img src="${path}" alt="${esc(label)}" loading="lazy" onerror="this.parentNode.innerHTML='<div class=slot><div><b>Foto pendiente</b><br>${esc(label)}<br><small>Sube el archivo a <code>${path}</code> y aparecerá aquí.</small></div></div>'"><figcaption>${esc(label)}</figcaption></figure>`;
 }
@@ -181,9 +186,7 @@ function bdjDetail(m,i){
   <div class="callout warn"><b class="t">Seguridad</b>${m.seguridad}</div>
   <div class="card"><h3>Qué hay detrás de este movimiento</h3><p>${tag("trad")} ${m.trad}</p><p>${tag("inv")} Sobre el Baduanjin en conjunto: las revisiones recogen mejoras posibles en equilibrio, fuerza y capacidad cardiorrespiratoria, con evidencia limitada (<a href="#/evidencia">ver</a>). No hay estudios que prueben efectos de un solo movimiento.</p><p>${tag("mine")} ${m.bio}</p><p>${tag("mine")} ${m.linea}</p></div>
  </div><div>
-  ${photoSlot("media/baduanjin/"+m.n+".jpg","Foto de la pieza "+m.n+": "+m.es)}
-  <div style="height:16px"></div>
-  ${photoSlot("media/baduanjin/"+m.n+"-b.jpg","Segunda foto (vista lateral)")}
+  ${bdjPhoto(m.n,"Pieza "+m.n+": "+m.es)}
   <div style="height:16px"></div>
   ${myVideoBlock("bdj"+m.n)}
   <div class="card"><h3>Mi nota</h3><textarea data-nota="bdj${m.n}" placeholder="Qué he notado, qué me cuesta…">${esc((S.notas||{})["bdj"+m.n]||"")}</textarea></div>
@@ -192,7 +195,7 @@ function bdjDetail(m,i){
 }
 
 PAGES.yijinjing=(arg)=>{
- const lst=YJJ.map(y=>`<details><summary><b>${y.n}. ${y.en}</b> <span class="rep">${y.nivel}</span></summary><p>${y.idea}</p><p><b>Clave:</b> ${y.clave}</p><p><b>Error frecuente:</b> ${y.error}</p>${photoSlot("media/yijinjing/"+y.n+".jpg","Foto de la forma "+y.n)}${myVideoBlock("yjj"+y.n)}</details>`).join("");
+ const lst=YJJ.map(y=>`<details><summary><b>${y.n}. ${y.en}</b> <span class="rep">${y.nivel}</span></summary><p>${y.idea}</p><p><b>Clave:</b> ${y.clave}</p><p><b>Error frecuente:</b> ${y.error}</p><p><small>Fotos y esquemas de esta forma: no hay una imagen con licencia libre que pueda mostrar aquí. Búscala en <a href="https://commons.wikimedia.org/w/index.php?search=Yijinjing&ns6=1" target="_blank" rel="noopener">Wikimedia Commons (Yijinjing)</a> o mira la forma en un vídeo de la sección de recursos.</small></p>${myVideoBlock("yjj"+y.n)}</details>`).join("");
  return `<div class="crumb">Practicar</div><h1>Yijinjing <small style="color:var(--tx3);font-weight:400">易筋经</small></h1>
  <p class="lead">Las 12 rutinas estandarizadas por la CHQA. Movimientos amplios y suaves con torsión, flexión y extensión de la columna con la cintura como eje.</p>
  ${callout("Cuándo llegar aquí","Fase 4 (semanas 9 a 16 como referencia): empieza cuando la forma completa del Baduanjin sea fluida. Dos formas cada una o dos semanas.","gold")}
