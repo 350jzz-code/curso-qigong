@@ -34,7 +34,7 @@ window.EVIDENCIA = [
 
 window.TAREAS = [
  {id:"t1", tipo:"Leer", prio:"Alta", t:"Leer el resumen de la revisión «Baduanjin Qigong for Health Benefits» (2017, ensayos aleatorizados)", donde:"PubMed 28367223", url:"https://pubmed.ncbi.nlm.nih.gov/28367223/", por:"Es la revisión general más citada. La encontré pero no pude leer su resumen."},
- {id:"t2", tipo:"Leer", prio:"Alta", t:"Revisión de Baduanjin con dolor musculoesquelético y sueño en enfermedades crónicas", donde:"PMC5858275", url:"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5858275/", por:"Para saber qué hay detrás del «mejora el sueño»."},
+ {id:"t2", tipo:"Leer", prio:"Alta", t:"Revisión de Baduanjin con dolor musculoesquelético y sueño en enfermedades crónicas", donde:"PMC5858275", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC5858275/", por:"Para saber qué hay detrás del «mejora el sueño»."},
  {id:"t3", tipo:"Evaluar", prio:"Alta", t:"Comparar 3 vídeos de Baduanjin con las descripciones de tu libro CHQA", donde:"Pestaña Vídeos", url:"#/videos", por:"No he visto los vídeos enteros: hay que comprobar que enseñan la versión que estudias."},
  {id:"t4", tipo:"Evaluar", prio:"Alta", t:"Grabarte en vídeo una sesión de Baduanjin y revisar pies, rodillas y hombros", donde:"Tu móvil", url:"", por:"No puedo ver tu postura; la grabación es la forma más barata de corregirla."},
  {id:"t5", tipo:"Aprender", prio:"Alta", t:"Aprender a medir tu pulso en reposo y hacer el test de silla de 30 s y de equilibrio (semana 0)", donde:"Tabla del experimento personal", url:"#/diario", por:"Sin una línea de base no hay forma de saber qué te cambia."},
