@@ -34,6 +34,7 @@ function myVideoBlock(key){
   <div style="display:grid;gap:8px;grid-template-columns:1fr 1fr auto"><input type="url" placeholder="https://… (YouTube, Vimeo…)" id="mv-u-${key}"><input type="text" placeholder="Título o nota" id="mv-t-${key}"><button class="btn primary" data-addvid="${key}">Añadir</button></div></div>`;
 }
 const YT=(id,t)=>"https://www.youtube.com/watch?v="+id+(t?"&t="+t+"s":"");
+const YJJ_T={1:436,2:452,3:473,4:496,5:534,6:612,7:688,8:827,9:906,10:970,11:1029,12:1108};
 const BDJ_T={1:43,2:138,3:230,4:299,5:369,6:464,7:599,8:653};
 function guiaBdj(n,es){
   const t=BDJ_T[n];
@@ -212,13 +213,13 @@ function bdjDetail(m,i){
 }
 
 PAGES.yijinjing=(arg)=>{
- const lst=YJJ.map(y=>`<details><summary><b>${y.n}. ${y.en}</b> <span class="rep">${y.nivel}</span></summary><p>${y.idea}</p><p><b>Clave:</b> ${y.clave}</p><p><b>Error frecuente:</b> ${y.error}</p><p><small>Fotos y esquemas de esta forma: no hay una imagen con licencia libre que pueda mostrar aquí. Búscala en <a href="https://commons.wikimedia.org/w/index.php?search=Yijinjing&ns6=1" target="_blank" rel="noopener">Wikimedia Commons (Yijinjing)</a> o mira la forma en un vídeo de la sección de recursos.</small></p>${myVideoBlock("yjj"+y.n)}</details>`).join("");
+ const lst=YJJ.map(y=>`<details><summary><b>${y.n}. ${y.en}</b> <span class="rep">${y.nivel}</span></summary><p>${y.idea}</p><p><b>Clave:</b> ${y.clave}</p><p><b>Error frecuente:</b> ${y.error}</p><p>🎬 <a href="${YT("Ae2u4woPi6E",YJJ_T[y.n])}" target="_blank" rel="noopener">Ver esta forma en la demostración (min ${Math.floor(YJJ_T[y.n]/60)}:${String(YJJ_T[y.n]%60).padStart(2,"0")}, en inglés, con el nombre en pantalla)</a></p><p><small>Fotos y esquemas de esta forma: no hay una imagen con licencia libre que pueda mostrar aquí. Búscala en <a href="https://commons.wikimedia.org/w/index.php?search=Yijinjing&ns6=1" target="_blank" rel="noopener">Wikimedia Commons (Yijinjing)</a> o mira la forma en un vídeo de la sección de recursos.</small></p>${myVideoBlock("yjj"+y.n)}</details>`).join("");
  return `<div class="crumb">Practicar</div><h1>Yijinjing <small style="color:var(--tx3);font-weight:400">易筋经</small></h1>
  <p class="lead">Las 12 rutinas estandarizadas por la CHQA. Movimientos amplios y suaves con torsión, flexión y extensión de la columna con la cintura como eje.</p>
  ${callout("Cuándo llegar aquí","Fase 4 (semanas 9 a 16 como referencia): empieza cuando la forma completa del Baduanjin sea fluida. Dos formas cada una o dos semanas.","gold")}
  <div class="callout violet"><b class="t">Una polémica que conviene conocer</b>${tag("trad")} Mitchell sostiene que el Yijinjing es un conjunto de principios y que las rutinas de la CHQA no son el formato original; ${tag("no")} la leyenda de Bodhidharma no está comprobada. Lo que tienes aquí es una versión moderna estandarizada.</div>
  ${lst}
- ${guiaGrupo("Yijinjing","No he anotado en qué minuto está cada forma; los vídeos muestran las 12 formas en orden. Compáralas con el manual: algunas versiones difieren.")}
+ ${guiaGrupo("Yijinjing","Cada forma de arriba enlaza a su minuto en el vídeo «12 Forms Tutorial» (Flash Dniwer); los demás no los he cronometrado. Compáralas con el manual: algunas versiones difieren.")}
  <h2>Qué dice la investigación</h2><div class="card">${tag("inv")} Una revisión de 2024 (10 ensayos, 590 personas mayores de 60) halló efectos grandes en la prueba de levantarse de la silla, pero con certeza baja y sin ensayos de alta calidad. Ver <a href="#/evidencia">Evidencia</a>. ${tag("no")} Las afirmaciones del prólogo del manual (prevenir y curar enfermedades de varios sistemas) no citan estudios.</div>
  <div class="callout warn"><b class="t">Seguridad</b>${tag("seg")} Las formas 8 (sentadilla), 10 (arco inverso) y 11 (flexión profunda con piernas rectas) exigen progresión. Rango corto primero. Sin retener el aire. Sin apretar la mandíbula. Si hay mareo al incorporarte, dolor lumbar o cervical: para.</div>`;
 };
