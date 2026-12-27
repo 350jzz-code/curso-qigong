@@ -33,6 +33,21 @@ function myVideoBlock(key){
   return `<div class="card"><h3>🎥 Mis vídeos para este tema</h3><ul>${rows||"<li><small>Aún no hay ninguno. Pega un enlace y se guarda en tu navegador.</small></li>"}</ul>
   <div style="display:grid;gap:8px;grid-template-columns:1fr 1fr auto"><input type="url" placeholder="https://… (YouTube, Vimeo…)" id="mv-u-${key}"><input type="text" placeholder="Título o nota" id="mv-t-${key}"><button class="btn primary" data-addvid="${key}">Añadir</button></div></div>`;
 }
+const YT=(id,t)=>"https://www.youtube.com/watch?v="+id+(t?"&t="+t+"s":"");
+const BDJ_T={1:43,2:138,3:230,4:299,5:369,6:464,7:599,8:653};
+function guiaBdj(n,es){
+  const t=BDJ_T[n];
+  const es_v=(VIDEOS||[]).filter(v=>v.g==="Baduanjin"&&v.idioma==="ES");
+  return `<div class="card"><h3>🎬 Cómo se hace, en vídeo</h3>
+  <p><a href="${YT("rSzpTLQap0o",t)}" target="_blank" rel="noopener"><b>Pieza ${n} en la demostración de Faye Yip (versión estándar CHQA)</b></a> — abre el vídeo justo donde empieza esta pieza (min ${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}). Está en inglés, con el nombre de la pieza en pantalla; sirve para ver el movimiento completo y su ritmo.</p>
+  <p>En español, rutinas completas (no he anotado en qué minuto está cada pieza; ve a la pieza ${n}, «${esc(es)}»):</p>
+  <ul>${es_v.map(v=>`<li><a href="${YT(v.id)}" target="_blank" rel="noopener">${esc(v.t)}</a> <small>· ${esc(v.c)}</small></li>`).join("")}</ul>
+  <p><small>Los minutos de la demostración de Faye Yip son los capítulos que marca el propio vídeo. Compara siempre con la descripción del movimiento de arriba: un vídeo puede mostrar una versión distinta. Mírate grabado, no puedo ver tu postura.</small></p></div>`;
+}
+function guiaGrupo(g,aviso){
+  const L=(VIDEOS||[]).filter(v=>v.g===g);
+  return `<div class="card"><h3>🎬 Vídeos para ver cómo se hace</h3><ul>${L.map(v=>`<li><a href="${YT(v.id)}" target="_blank" rel="noopener">${esc(v.t)}</a> <small>· ${esc(v.c)} · ${v.idioma}. ${esc(v.nota)}</small></li>`).join("")}</ul>${aviso?`<p><small>${aviso}</small></p>`:""}</div>`;
+}
 const callout=(t,b,k="")=>`<div class="callout ${k}"><b class="t">${t}</b>${b}</div>`;
 const AVISO=callout("Seguridad","Movimiento suave, sin forzar y sin retener la respiración. Dolor agudo, mareo, opresión en el pecho o una molestia que persiste: para y consulta a un profesional sanitario. No puedo ver tu postura: grábate o acude a un profesor presencial.","warn");
 
@@ -171,6 +186,7 @@ PAGES.baduanjin=(arg)=>{
  <p class="lead">Las ocho piezas del brocado, en la versión estandarizada de la Asociación China de Qigong para la Salud (CHQA, edición española de 2008). Una serie suave de pie, ideal para empezar.</p>
  <div class="callout"><b class="t">Cómo estudiar</b>Dos movimientos nuevos por sesión como máximo. Al principio, respiración natural y pocas repeticiones; sube las repeticiones del libro (6, 3, 3, 3, 3, 6, 3, 7) cuando estén seguras.</div>
  <div class="grid">${lst}</div>
+ ${guiaGrupo("Baduanjin","Cada pieza tiene además un enlace al minuto exacto en la demostración de Faye Yip. Varias versiones difieren entre sí: no hay una única forma correcta.")}
  <h2>${BDJ_PREP.titulo}</h2><div class="card"><p><b>Preparación.</b> ${BDJ_PREP.prep}</p><p><b>Errores:</b> ${BDJ_PREP.errores.join("; ")}.</p><p><b>Cierre.</b> ${BDJ_PREP.cierre}</p></div>
  <div class="callout violet"><b class="t">Versiones distintas</b>La versión de Kenneth Cohen difiere de la CHQA (por ejemplo, su primera pieza añade elevarse sobre las puntas y apoyar las manos en la coronilla). No hay una única forma «correcta»; elige una y sé coherente. Mira que el vídeo que sigas coincida con tu libro.</div>
  ${AVISO}`;
@@ -188,6 +204,7 @@ function bdjDetail(m,i){
  </div><div>
   ${bdjPhoto(m.n,"Pieza "+m.n+": "+m.es)}
   <div style="height:16px"></div>
+  ${guiaBdj(m.n,m.es)}
   ${myVideoBlock("bdj"+m.n)}
   <div class="card"><h3>Mi nota</h3><textarea data-nota="bdj${m.n}" placeholder="Qué he notado, qué me cuesta…">${esc((S.notas||{})["bdj"+m.n]||"")}</textarea></div>
  </div></div>
@@ -201,6 +218,7 @@ PAGES.yijinjing=(arg)=>{
  ${callout("Cuándo llegar aquí","Fase 4 (semanas 9 a 16 como referencia): empieza cuando la forma completa del Baduanjin sea fluida. Dos formas cada una o dos semanas.","gold")}
  <div class="callout violet"><b class="t">Una polémica que conviene conocer</b>${tag("trad")} Mitchell sostiene que el Yijinjing es un conjunto de principios y que las rutinas de la CHQA no son el formato original; ${tag("no")} la leyenda de Bodhidharma no está comprobada. Lo que tienes aquí es una versión moderna estandarizada.</div>
  ${lst}
+ ${guiaGrupo("Yijinjing","No he anotado en qué minuto está cada forma; los vídeos muestran las 12 formas en orden. Compáralas con el manual: algunas versiones difieren.")}
  <h2>Qué dice la investigación</h2><div class="card">${tag("inv")} Una revisión de 2024 (10 ensayos, 590 personas mayores de 60) halló efectos grandes en la prueba de levantarse de la silla, pero con certeza baja y sin ensayos de alta calidad. Ver <a href="#/evidencia">Evidencia</a>. ${tag("no")} Las afirmaciones del prólogo del manual (prevenir y curar enfermedades de varios sistemas) no citan estudios.</div>
  <div class="callout warn"><b class="t">Seguridad</b>${tag("seg")} Las formas 8 (sentadilla), 10 (arco inverso) y 11 (flexión profunda con piernas rectas) exigen progresión. Rango corto primero. Sin retener el aire. Sin apretar la mandíbula. Si hay mareo al incorporarte, dolor lumbar o cervical: para.</div>`;
 };
