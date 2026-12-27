@@ -54,6 +54,9 @@ window.TAREAS = [
 ];
 
 window.VIDEOS = [
+ {id:"-sQN0nEvJEw", g:"Respiración y postura", idioma:"ES", t:"Técnica de Respiración Diafragmática, Profunda, Torácica | Guía práctica para Principiantes", c:"Fisiokorb", nota:"Explicación de unos 3 minutos; leí la transcripción entera. Distingue respiración torácica, diafragmática y completa; no incluye retenciones. Dice que la respiración abdominal «masajea» las vísceras: es divulgación sin estudio citado."},
+ {id:"eP3VHiqmelc", g:"Respiración y postura", idioma:"ES", t:"Respiración diafragmática: relajación guiada", c:"Amanda Guadamillas · Psicología", nota:"Práctica guiada de unos 8 minutos; leí la transcripción entera. Por la nariz, manos en pecho y abdomen, sin retención de aire y sin promesas médicas."},
+ {id:"UgBCks_brbM", g:"Respiración y postura", idioma:"ES", t:"Zhan Zhuang Qigong - Abrazar el árbol", c:"Alquimia Interna · Iván Trujillo", nota:"Cómo colocar la postura de pie (abrazar el árbol), unos 9 minutos. Busqué palabras de retención de aire en la transcripción (no hay), pero solo leí con detalle el inicio y el final. Habla de «equilibrio emocional» desde la tradición: no demostrado."},
  {id:"rSzpTLQap0o", g:"Baduanjin", idioma:"EN", t:"Health Qigong - Ba duan Jin / Eight Pieces of Brocade by Li Hui (Faye Yip) [1080p]", c:"Deyin Taijiquan Institute", nota:"El título usa «Health Qigong», nombre de la serie CHQA. Compruébalo contra tu libro."},
  {id:"ENCZb1z9tYg", g:"Baduanjin", idioma:"EN", t:"Health Qigong with Yan (八段锦 英文版 Ba Duan Jin) - Eight Pieces of Brocade (English)", c:"Follow Me Learn Tai-Ji", nota:"Instrucción en inglés; también usa el nombre «Health Qigong»."},
  {id:"tyN-OCAIhec", g:"Baduanjin", idioma:"EN", t:"Baduanjin Qigong for Beginners — 8 Pieces of Brocade (Full Routine)", c:"Todds Zen", nota:"Rutina completa para principiantes; no sé qué versión sigue."},

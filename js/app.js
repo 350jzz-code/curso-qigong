@@ -83,7 +83,7 @@ PAGES.home=()=>{
   <a class="tile" href="#/mapa"><b>🧬 Mapa del cuerpo</b><p>Chakras, dantian, flujos de qi y movimientos relacionados en un cuerpo interactivo.</p></a>
   <a class="tile" href="#/evidencia"><b>🔬 Evidencia</b><p>Seis revisiones leídas y qué no se sostiene todavía.</p></a>
   <a class="tile" href="#/investigar"><b>🔎 Por investigar</b><p>Tabla de cosas por mirar, aprender o evaluar antes y durante el curso.</p></a>
-  <a class="tile" href="#/videos"><b>🎬 Vídeos y fotos</b><p>18 vídeos comprobados (existen y coinciden con su título) y huecos para tus fotos.</p></a>
+  <a class="tile" href="#/videos"><b>🎬 Vídeos y fotos</b><p>21 vídeos comprobados (existen y coinciden con su título) y huecos para tus fotos.</p></a>
   <a class="tile" href="#/sesion"><b>⏱️ Sesión de hoy</b><p>Elige 5, 10 o 20 minutos: cronómetro guiado y respiración con ritmo.</p></a>
   <a class="tile" href="#/quiz"><b>🎯 Quiz y mitos</b><p>Juega para aprender a separar investigación, tradición y humo. Ganas XP.</p></a>
   <a class="tile" href="#/lecciones"><b>💡 Diez mini-lecciones</b><p>Teoría en tres minutos, con historias y una prueba de un minuto.</p></a>
@@ -240,6 +240,7 @@ PAGES.cuerpo=()=>`<div class="crumb">Entender</div><h1>Cuerpo y fascias</h1><p c
 
 PAGES.respiracion=()=>`<div class="crumb">Entender</div><h1>Respiración y presencia</h1><p class="lead">Respirar sin forzar es la base. La presencia se entrena igual: poco, a menudo y sin esperar fuegos artificiales.</p>
  <h2>Respiración abdominal natural</h2>
+ ${guiaGrupo("Respiración y postura","Los dos primeros son de respiración; el tercero, de la postura de pie. Ninguno enseña retenciones: si un vídeo te las propone, ignóralas.")}
  <div class="card"><p>${tag("trad")} Las cinco palabras de Mitchell: quieta, profunda, cómoda, lenta y suave como algodón. El manual de la CHQA recomienda empezar con respiración natural y pasar a abdominal solo cuando los movimientos estén dominados.</p>
  <ol><li>Sentado o de pie, una mano en el abdomen.</li><li>Inhala por la nariz: el abdomen se expande suave.</li><li>Exhala sin empujar. Sin forzar, sin retener.</li><li>Cinco minutos. Si hay mareo, vuelve a respirar normal.</li></ol></div>
  <div class="callout warn"><b class="t">Reglas</b>${tag("seg")} No retengas el aire. No hagas respiración abdominal inversa ni técnicas de «embrión» sin profesor presencial. Si jadeas, estás yendo demasiado fuerte.</div>
@@ -315,7 +316,7 @@ PAGES.fuentes=()=>`<div class="crumb">Contrastar</div><h1>Fuentes</h1>
  <div class="callout gold"><b class="t">Rigor</b>Los libros tradicionales apenas citan estudios; sus afirmaciones de salud no se han tratado como pruebas. Las notas de estudio de cada libro están en la carpeta del proyecto.</div>
  <h2>Qué no he hecho</h2><p>No he visto los vídeos enteros, no he leído los artículos completos (solo los resúmenes) y no puedo ver tu postura.</p>`;
 
-window.QG={PAGES,NAV,get S(){return S},save,tag,callout,esc,route:()=>route(),$,$$,score,hooks:[],addXP(n){S.xp=(S.xp||0)+n;save();updateMini()}};
+window.QG={guiaGrupo,PAGES,NAV,get S(){return S},save,tag,callout,esc,route:()=>route(),$,$$,score,hooks:[],addXP(n){S.xp=(S.xp||0)+n;save();updateMini()}};
 /* ---------- router ---------- */
 function route(){
  const h=(location.hash||"#/").replace(/^#\/?/,"");

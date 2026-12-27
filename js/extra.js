@@ -17,6 +17,7 @@ P.plan=()=>{const s=S();const done=s.semanas||{};
 /* ---- sesión con cronómetro ---- */
 let T=null;
 P.sesion=()=>`<div class="crumb">Practicar</div><h1>Sesión de hoy</h1><p class="lead">Elige una rutina. Te guío paso a paso con el tiempo de cada bloque y, si quieres, con una luz que marca el ritmo de respiración.</p>
+ ${Q.guiaGrupo("Respiración y postura","Para ver cómo se hace antes de empezar: respiración guiada y postura de pie.")}
  ${callout("Antes","Pregúntate: ¿cómo estoy hoy y cuánto tiempo tengo? Si estás cansado o con molestias, haz la versión de 3 o 5 minutos o descansa.","gold")}
  <div class="grid">${RUTINAS.map(r=>`<div class="card"><h3>${r.n}</h3><p><small>${r.ap}</small></p><ol style="font-size:.88rem">${r.pasos.map(p=>`<li>${p.t} <small>(${fmt(p.s)})</small></li>`).join("")}</ol><button class="btn primary" data-rut="${r.id}">Empezar</button></div>`).join("")}</div>
  <div id="runner"></div>

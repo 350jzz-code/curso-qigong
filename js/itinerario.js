@@ -158,6 +158,7 @@ P.u=(arg)=>{
  <p>Elige duración: ${[5,10,15].map(d=>`<button class="btn${sel===d?" primary":""}" data-itdur="${d}">${d} min</button>`).join(" ")}</p>
  <div class="card"><ol>${U1_PRACT[sel].map(s=>`<li><b>${esc(s[0])}</b> · ${esc(s[1])}<br><span class="mut">${esc(s[2])}</span></li>`).join("")}</ol></div>
  ${callout("Seguridad","Sin retener el aire, sin forzar, al 70 %. Si hay dolor agudo, mareo, opresión en el pecho o una molestia que persiste, para y consulta a un profesional. No puedo ver tu postura: grábate o acude a un profesor presencial.","warn")}
+ ${Q.guiaGrupo("Respiración y postura","Para ver cómo se hace: la postura de pie y la respiración abdominal. Ninguno enseña retenciones.")}
  <p>También tienes un <a href="#/sesion">cronómetro guiado</a> si prefieres que te marque el tiempo.</p>
  <p><label><input type="checkbox" data-itchk="manana"${md?" checked":""}> He hecho la parte de la mañana</label></p>
  ${nd&&md?callout("Unidad 1 completa","Bien. La Unidad 2 («Estar de pie») está por escribir; cuando J dé el visto bueno a este formato, seguirá el itinerario.","gold"):""}
