@@ -150,7 +150,7 @@ P.u=(arg)=>{
  <h2>🌙 Noche · meditación para dormir (≈10 min)</h2>
  <div class="card"><p>Texto para leer antes o para recordar. No hace falta seguirlo al pie de la letra. <b>No es un tratamiento del insomnio</b>; si el problema persiste, consulta a un profesional.</p>
  <ol>${U1_MEDIT.map(s=>`<li><b>${esc(s[0])}.</b> ${esc(s[1])}</li>`).join("")}</ol>
- <p class="mut">Música opcional: el silencio también vale. (Las listas de Spotify no están publicadas aquí; si quieres incluir una, dímelo.)</p></div>
+ <p class="mut">Música opcional (el silencio también vale): <a href="https://open.spotify.com/playlist/1PZxIdnTH5RTHjvqQrsYpF" target="_blank" rel="noopener">lista «Medit_Deep_Theta»</a> para meditar o dormir, y <a href="https://open.spotify.com/playlist/7j6oxGGCjb8eMj2q587gAX" target="_blank" rel="noopener">lista «¥»</a>. Son listas personales del autor del curso; se abren en Spotify. Que una música «induzca ondas theta» no está demostrado ${tag("no")}: elige la que te relaje, a volumen bajo.</p></div>
  <p><label><input type="checkbox" data-itchk="noche"${nd?" checked":""}> He hecho la parte de la noche</label></p>
  <h2>☀️ Mañana · leer (≈${m3} min)</h2>
  <div class="card lectura">${U1_MANANA}</div>
