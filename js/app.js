@@ -52,7 +52,7 @@ PAGES.home=()=>{
  <div class="in"><div class="kicker">Qigong · Artes internas · Curso personal</div>
  <h1>De <span class="grad">0</span> a <span class="grad">80</span>.<br>Mueve el cuerpo. Entiende por qué.</h1>
  <p class="lead">Un curso práctico y honesto: aprendes Baduanjin y Yijinjing, descubres qué dice la tradición del qi, los dantian y los chakras, y separas lo que está respaldado por investigación de lo que no. No para enseñar: para <b>conocerlo desde dentro</b> y aplicarlo en ti.</p>
- <div class="cta"><a class="btn primary" href="#/baduanjin/1" style="padding:12px 24px;font-size:1rem">Empezar la primera pieza</a><a class="btn" href="#/ruta" style="padding:12px 24px;font-size:1rem">Ver la ruta 0→80</a></div>
+ <div class="cta"><a class="btn primary" href="#/empieza" style="padding:12px 24px;font-size:1rem">Empieza aquí</a><a class="btn" href="#/ruta" style="padding:12px 24px;font-size:1rem">Ver la ruta 0→80</a></div>
  <p style="margin-top:28px;color:var(--tx3)">Ahora estás en <b style="color:var(--jade)">${s}/80</b> · nivel <b>${n.nombre}</b></p></div></section>
  <div class="grid">
   <div class="tile"><div class="big">8+12</div><p>ejercicios guiados: las 8 piezas del Baduanjin y las 12 formas del Yijinjing, con errores frecuentes y adaptaciones.</p></div>
@@ -63,7 +63,7 @@ PAGES.home=()=>{
  <div class="card"><p>${tag("inv")} Hay estudios publicados. Aun así, digo cuántos y qué límites tienen.</p><p>${tag("trad")} Es el marco de la tradición (qi, meridianos, dantian). Lo explico como lo cuenta la tradición, sin darlo por cierto.</p><p>${tag("no")} No hay pruebas o hay motivos para dudar.</p><p>${tag("mine")} Mi propia lectura o inferencia al relacionar fuentes: sirve de mapa, no de hecho.</p><p>${tag("seg")} Aviso de seguridad.</p></div>
  <h2>Por dónde seguir</h2>
  <div class="grid">
-  <a class="tile" href="https://350jzz-code.github.io/raices-del-aliento/"><b>🌳 Raíces del Aliento</b><p>El curso como libro-aventura: capítulos, raíces que eliges y una caja para escribir cómo te sientes hoy.</p></a>
+  <a class="tile" href="https://350jzz-code.github.io/raices-del-aliento/"><b>🌳 Raíces del Aliento</b><p>La versión para jóvenes: una historia con capítulos, ejercicios que eliges y una caja para escribir cómo te sientes hoy.</p></a>
   <a class="tile" href="#/ruta"><b>🧭 Ruta 0→80</b><p>Siete pilares con criterios que marcas tú. Sin calendario: avanzas cuando cumples.</p></a>
   <a class="tile" href="#/mapa"><b>🧬 Mapa del cuerpo</b><p>Chakras, dantian, flujos de qi y movimientos relacionados en un cuerpo interactivo.</p></a>
   <a class="tile" href="#/evidencia"><b>🔬 Evidencia</b><p>Seis revisiones leídas y qué no se sostiene todavía.</p></a>
